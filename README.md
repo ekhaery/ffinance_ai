@@ -1,5 +1,15 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Database
+
+This project runs against a local PostgreSQL + PostgREST stack rather than a
+hosted Supabase project. See [docs/LOCAL_DATABASE.md](docs/LOCAL_DATABASE.md)
+for setup:
+
+```bash
+sudo scripts/local-db/setup.sh
+```
+
 ## Getting Started
 
 First, run the development server:
